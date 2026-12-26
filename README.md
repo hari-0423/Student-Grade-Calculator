@@ -8,8 +8,8 @@ A comprehensive, menu-driven Python application built in **Google Colab** to man
 
 The **Student Grade Calculator** automates and simplifies academic record management. Moving beyond basic grade computation, it combines input validation, exception handling, comparative analytics, and file handling inside an interactive console application.
 
-* **Author:** A Harinath (Roll No: 20)
-* **Course:** 3rd Year BCA Data Science
+* **Author:** A HARINATH
+* **Course:** 3rd Year BCA
 * **Institution:** Kakinada Aditya Degree College, Srikakulam (Affiliated with Dr. B.R. Ambedkar University)
 * **Environment:** Google Colab (Python 3)
 * **Notebook:** `Mini_project_advanced_grade_calculator.ipynb`
